@@ -50,10 +50,10 @@
     var items = [
       [D.entries.length, 'commentary entries'],
       [Object.keys(voices).length, 'Catholic voices'],
-      [Math.min.apply(null, years) + '–' + Math.max.apply(null, years), 'years covered (AD)'],
-      [verified + '/' + D.entries.filter(function (e) { return e.mode === 'quote'; }).length, 'quotations checked against sources']
+      ['AD ' + Math.min.apply(null, years) + '–' + Math.max.apply(null, years), ''],
+      [verified + '/' + D.entries.filter(function (e) { return e.mode === 'quote'; }).length, 'quotations checked against their sources']
     ];
-    document.getElementById('stats').innerHTML = items.map(function (i) { return '<div class="stat"><b>' + i[0] + '</b><span>' + i[1] + '</span></div>'; }).join('');
+    document.getElementById('stats').innerHTML = items.map(function (i) { return '<span class="stat"><b>' + i[0] + '</b> ' + i[1] + '</span>'; }).join(' ');
   }
 
   function setTab(view) {
@@ -87,8 +87,8 @@
     if (e.mode !== 'quote') return '<span class="badge s" title="Paraphrase in our own words; follow the link for the original">Summary</span>';
     var v = (D.ver.entries || {})[e.id] || {};
     var q = '<span class="badge q" title="Words of the author in a public-domain translation">Direct quotation</span>';
-    if (v.status === 'exact') return q + '<span class="badge v" title="Every quoted segment was found letter-for-letter in the linked source text">✓ verified</span>';
-    if (v.status === 'ocr') return q + '<span class="badge v" title="Matched against an OCR scan of the printed book (similarity ' + Math.round(v.min_score * 1000) / 10 + '%)">✓ verified (scan)</span>';
+    if (v.status === 'exact') return q + '<span class="badge v" title="Every quoted segment was found letter-for-letter in the linked source text">verified</span>';
+    if (v.status === 'ocr') return q + '<span class="badge v" title="Matched against an OCR scan of the printed book (similarity ' + Math.round(v.min_score * 1000) / 10 + '%)">verified against a scan</span>';
     return q;
   }
 
@@ -162,7 +162,7 @@
       }
       var f = applyFilters(list);
       return '<div class="panel-head"><div>' + head + '</div><button class="btn" onclick="window.print()">Print this page</button></div>' + eraFilters() +
-        '<p class="sub ui" style="font-size:13px;margin-top:8px">' + f.length + ' of ' + list.length + ' entries, oldest first' + (R.refrain ? ' · Refrain: ' + esc(R.refrain) : '') + '</p>' +
+        '<p class="sub ui" style="font-size:16px;margin:8px 0 4px">' + f.length + ' of ' + list.length + ' entries, oldest first' + (R.refrain ? ' · <span class="resp">℟.</span>' + esc(R.refrain) : '') + '</p>' +
         '<div class="cards">' + (f.length ? f.map(function (e) { return card(e, {r: R.id, v: v}); }).join('') : '<p class="empty">No entries match these filters.</p>') + '</div>';
     }
     $main.innerHTML = picker + '<div class="layout">' + verses + '<section id="panel" aria-live="polite">' + panel() + '</section></div>';
@@ -250,7 +250,7 @@
     $main.innerHTML = '<h2>Voices</h2><p class="sub">' + keys.length + ' authors, oldest first. Saints and Doctors of the Church stand beside commentators who were never canonized; each card says which.</p><div class="voices">' +
       keys.map(function (k) {
         var a = D.authors[k], n = D.entries.filter(function (e) { return e.author === k; }).length;
-        return '<button class="vcard" data-a="' + k + '"><span class="era era-' + ek(a.era) + '">' + esc(a.era) + '</span><h3 style="margin-top:6px">' + esc(a.name) + '</h3><span class="ui" style="font-size:13px;color:var(--muted)">' + esc(a.life) + ' · ' + n + ' entr' + (n === 1 ? 'y' : 'ies') + '</span><p>' + esc(a.role) + '</p></button>';
+        return '<button class="vcard" data-a="' + k + '"><span class="era era-' + ek(a.era) + '">' + esc(a.era) + '</span><h3 style="margin-top:6px">' + esc(a.name) + '</h3><span class="ui" style="font-size:15.5px;font-style:italic;color:var(--muted)">' + esc(a.life) + ' · ' + n + ' entr' + (n === 1 ? 'y' : 'ies') + '</span><p>' + esc(a.role) + '</p></button>';
       }).join('') + '</div>';
     Array.prototype.forEach.call($main.querySelectorAll('.vcard'), function (b) { b.onclick = function () { location.hash = '#/voices/' + b.getAttribute('data-a'); }; });
   }
@@ -281,7 +281,7 @@
       '<li><b>Summary</b>: our paraphrase, used for modern papal texts, which are still under copyright (Libreria Editrice Vaticana). Read the full text at the vatican.va link on each card.</li>' +
       '<li><b>Editor\'s note / interpretation</b>: context and connections we add, such as the thread introductions. They are never presented as the author\'s words.</li></ul>' +
       '<h3>How quotations are checked</h3><p>A script (<code>tools/verify.py</code>) downloads every source, reduces both the source and our quotation to plain lowercase letters, and looks for each quoted segment. Scans of printed books (Bellarmine, Lapide, Bernard, and the Luke volume of the Catena) contain OCR errors, so for those sources a segment may also pass at 96% or higher letter similarity; such entries are marked “verified (scan)”. The Bible text is checked the same way against Haydock\'s Douay-Rheims. Anyone can re-run it with <code>python3 tools/verify.py</code> (Python standard library only).</p>' +
-      '<p class="ui" style="font-size:15px"><b>Last check:</b> ' + esc(v.generated || 'n/a') + ' · exact: ' + (c.exact || 0) + ' · scan-matched: ' + (c.ocr || 0) + ' · failed: ' + (c.failed || 0) + ' · summaries: ' + (c.summary || 0) +
+      '<p class="ui" style="font-size:16.5px"><b>Last check:</b> ' + esc(v.generated || 'n/a') + ' · exact: ' + (c.exact || 0) + ' · scan-matched: ' + (c.ocr || 0) + ' · failed: ' + (c.failed || 0) + ' · summaries: ' + (c.summary || 0) +
       ' · Bible verses matched: ' + Object.keys(rv).map(function (k) { return rv[k].matched + '/' + rv[k].verses; }).join(', ') + '</p>' +
       '<h3>Things to know</h3><ul>' +
       '<li>Many patristic texts come through Thomas Aquinas\'s <i>Catena Aurea</i> (1262-1264), where Aquinas sometimes abridges or paraphrases. Attributions follow the Catena, including works now known to be by other authors: “Pseudo-Jerome” (a 7th-century commentary on Mark) and Victor of Antioch, whom Aquinas quotes as Chrysostom.</li>' +
