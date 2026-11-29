@@ -20,7 +20,8 @@
   function yearLabel(y) { return y < 1000 ? 'c. ' + y : String(y); }
   function centuryOf(y) { return Math.floor((y - 1) / 100) + 1; }
   function ordinal(n) { var s = ['th', 'st', 'nd', 'rd'], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
-  function byYear(a, b) { return author(a).year - author(b).year; }
+  function yr(e) { return e.year || author(e).year; }
+  function byYear(a, b) { return yr(a) - yr(b); }
 
   function load(name) { return fetch('data/' + name + '.json').then(function (r) { return r.json(); }); }
 
@@ -41,7 +42,7 @@
   });
 
   function stats() {
-    var years = D.entries.map(function (e) { return author(e).year; });
+    var years = D.entries.map(yr);
     var voices = {};
     D.entries.forEach(function (e) { voices[e.author] = 1; });
     var c = D.ver.counts || {};
@@ -184,7 +185,7 @@
         var es = t.entries.map(function (id) { return D.byId[id]; }).filter(Boolean).sort(byYear);
         var html = '', p = null;
         es.forEach(function (e) {
-          var y = author(e).year;
+          var y = yr(e);
           if (p !== null && y - p > 0) html += '<div class="link"><div></div><div class="gap">… ' + (y - p) + ' years later …</div></div>';
           html += '<div class="link"><div class="yr">' + yearLabel(y) + '</div><div>' + card(e) + '</div></div>';
           p = y;
