@@ -84,7 +84,7 @@ h3{font-weight:500;font-size:23px;line-height:1.2;margin:0 0 4px}
 .panel-head{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-start;justify-content:space-between;margin-bottom:6px}
 .panel-head>div{flex:1 1 320px}
 .vtext{font-size:23px;line-height:1.42;margin:6px 0 16px;hyphens:auto}
-.vtext::first-letter{float:left;font-size:3.05em;line-height:.84;margin:.07em .08em 0 0;color:var(--red);font-weight:500}
+.vtext::first-letter{color:var(--red);font-size:1.3em;line-height:1;font-weight:500}
 .filters{display:flex;flex-wrap:wrap;gap:4px 18px;padding:6px 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
 .chip{all:unset;cursor:pointer;font-size:17px;color:var(--muted);padding:1px 0;border-bottom:1px solid transparent}
 .chip:hover{color:var(--ink)}
