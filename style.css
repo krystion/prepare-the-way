@@ -139,6 +139,11 @@ mark{background:var(--gold-2);color:#231c2e;border-radius:2px}
 }
 @media (max-width:560px){
   body{font-size:16px}
+  .hero{padding:24px 16px 20px}
+  .lede{font-size:17px}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{min-width:0;padding:6px 8px}
+  .stat b{font-size:19px}
   .cols{grid-template-columns:1fr}
   .century{grid-template-columns:1fr;gap:6px}
   .link{grid-template-columns:48px 1fr;gap:10px}
