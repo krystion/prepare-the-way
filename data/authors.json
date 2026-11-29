@@ -1,0 +1,266 @@
+{
+ "irenaeus": {
+  "name": "St. Irenaeus of Lyons",
+  "life": "c. 130-202",
+  "year": 180,
+  "era": "Patristic",
+  "role": "Bishop, Father of the Church; Doctor of the Church (2022)",
+  "bio": "Bishop of Lyons who heard Polycarp, a disciple of the apostle John. His Against Heresies is the great second-century defence of the one God of both Testaments."
+ },
+ "clement-alex": {
+  "name": "Clement of Alexandria",
+  "life": "c. 150-215",
+  "year": 195,
+  "era": "Patristic",
+  "role": "Early Church writer (not on the Roman calendar of saints)",
+  "bio": "Teacher in Alexandria. The Instructor presents Christ the Word as the tutor who leads the baptized like children."
+ },
+ "origen": {
+  "name": "Origen of Alexandria",
+  "life": "c. 185-253",
+  "year": 231,
+  "era": "Patristic",
+  "role": "Early Church writer (not canonized; some later opinions condemned)",
+  "bio": "The most prolific exegete of the early Church. Later Fathers drew on his commentaries even while rejecting some of his speculations."
+ },
+ "cyprian": {
+  "name": "St. Cyprian of Carthage",
+  "life": "c. 210-258",
+  "year": 256,
+  "era": "Patristic",
+  "role": "Bishop and martyr",
+  "bio": "Bishop of Carthage, martyred under Valerian. His treatise on patience was written during a bitter controversy, around 256."
+ },
+ "methodius": {
+  "name": "St. Methodius of Olympus",
+  "life": "d. c. 311",
+  "year": 300,
+  "era": "Patristic",
+  "role": "Bishop and martyr",
+  "bio": "Bishop in Lycia and opponent of Origen's views on the resurrection; martyred c. 311."
+ },
+ "cyril-jer": {
+  "name": "St. Cyril of Jerusalem",
+  "life": "c. 313-386",
+  "year": 350,
+  "era": "Patristic",
+  "role": "Bishop, Doctor of the Church",
+  "bio": "Gave his Catechetical Lectures to candidates for baptism in Jerusalem around 350, a few steps from the places they describe."
+ },
+ "hilary": {
+  "name": "St. Hilary of Poitiers",
+  "life": "c. 310-367",
+  "year": 358,
+  "era": "Patristic",
+  "role": "Bishop, Doctor of the Church",
+  "bio": "The 'Athanasius of the West', exiled for defending the divinity of Christ; author of On the Trinity."
+ },
+ "greg-nyssa": {
+  "name": "St. Gregory of Nyssa",
+  "life": "c. 335-395",
+  "year": 380,
+  "era": "Patristic",
+  "role": "Bishop",
+  "bio": "Younger brother of Basil, mystical theologian of the ascent of the soul."
+ },
+ "greg-naz": {
+  "name": "St. Gregory of Nazianzus",
+  "life": "329-390",
+  "year": 381,
+  "era": "Patristic",
+  "role": "Archbishop, Doctor of the Church",
+  "bio": "'The Theologian' of the Eastern Church. Oration 39 was preached at Constantinople for the feast of the Lights (Theophany), probably in 381."
+ },
+ "ambrose": {
+  "name": "St. Ambrose of Milan",
+  "life": "c. 339-397",
+  "year": 389,
+  "era": "Patristic",
+  "role": "Bishop, Doctor of the Church",
+  "bio": "Bishop of Milan who baptized Augustine. His Exposition of Luke grew out of his preaching."
+ },
+ "chrysostom": {
+  "name": "St. John Chrysostom",
+  "life": "c. 347-407",
+  "year": 390,
+  "era": "Patristic",
+  "role": "Archbishop of Constantinople, Doctor of the Church",
+  "bio": "'Golden-mouthed' preacher of Antioch and Constantinople. His 90 homilies on Matthew were preached in Antioch around 390."
+ },
+ "jerome": {
+  "name": "St. Jerome",
+  "life": "c. 347-420",
+  "year": 398,
+  "era": "Patristic",
+  "role": "Priest, Doctor of the Church",
+  "bio": "Translator of the Latin Vulgate and the greatest biblical scholar of the Latin Fathers."
+ },
+ "augustine": {
+  "name": "St. Augustine of Hippo",
+  "life": "354-430",
+  "year": 410,
+  "era": "Patristic",
+  "role": "Bishop, Doctor of the Church",
+  "bio": "Bishop of Hippo in North Africa. His sermons on the Psalms and on John, and The City of God, shaped Western reading of Scripture for a thousand years."
+ },
+ "cyril-alex": {
+  "name": "St. Cyril of Alexandria",
+  "life": "c. 376-444",
+  "year": 430,
+  "era": "Patristic",
+  "role": "Patriarch, Doctor of the Church",
+  "bio": "Patriarch of Alexandria and champion of Mary as Theotokos at the Council of Ephesus (431)."
+ },
+ "victor-ant": {
+  "name": "Victor of Antioch",
+  "life": "5th century",
+  "year": 450,
+  "era": "Patristic",
+  "role": "Priest and commentator (cited in the Catena as 'Pseudo-Chrysostom')",
+  "bio": "Antiochene presbyter whose commentary on Mark circulated under the name of Chrysostom; Aquinas quotes it as Chrysostom."
+ },
+ "greg-great": {
+  "name": "St. Gregory the Great",
+  "life": "c. 540-604",
+  "year": 591,
+  "era": "Patristic",
+  "role": "Pope, Doctor of the Church",
+  "bio": "Pope from 590. His Forty Gospel Homilies and the Moralia on Job are among the most-read works of the Latin Middle Ages."
+ },
+ "ps-jerome": {
+  "name": "Pseudo-Jerome (Expositio in Marcum)",
+  "life": "7th century",
+  "year": 630,
+  "era": "Patristic",
+  "role": "Anonymous commentator, long transmitted under Jerome's name",
+  "bio": "An early-medieval (probably Irish) commentary on Mark, the oldest surviving Latin commentary on that Gospel. Aquinas quotes it as 'Jerome'; modern editors call the author Pseudo-Jerome."
+ },
+ "bede": {
+  "name": "St. Bede the Venerable",
+  "life": "673-735",
+  "year": 725,
+  "era": "Medieval",
+  "role": "Monk of Jarrow, Doctor of the Church",
+  "bio": "Anglo-Saxon monk, historian and exegete. His commentary on Mark is a main source of Aquinas's Catena on that Gospel."
+ },
+ "theophylact": {
+  "name": "Theophylact of Ohrid",
+  "life": "c. 1050-1108",
+  "year": 1090,
+  "era": "Medieval",
+  "role": "Byzantine archbishop and commentator",
+  "bio": "Archbishop of Ohrid (Bulgaria) whose concise Gospel commentaries transmit Chrysostom's interpretation; Aquinas had them translated for the Catena."
+ },
+ "bernard": {
+  "name": "St. Bernard of Clairvaux",
+  "life": "1090-1153",
+  "year": 1120,
+  "era": "Medieval",
+  "role": "Abbot, Doctor of the Church",
+  "bio": "Cistercian abbot, the 'Mellifluous Doctor'. His four homilies on the Missus est (Luke 1:26-38) were written in the 1120s."
+ },
+ "aquinas": {
+  "name": "St. Thomas Aquinas",
+  "life": "1225-1274",
+  "year": 1263,
+  "era": "Medieval",
+  "role": "Dominican friar, Doctor of the Church",
+  "bio": "The Angelic Doctor. Besides the Summa he compiled the Catena Aurea (1262-1264), a continuous chain of patristic comment on the four Gospels."
+ },
+ "lyra": {
+  "name": "Nicholas of Lyra",
+  "life": "c. 1270-1349",
+  "year": 1330,
+  "era": "Medieval",
+  "role": "Franciscan exegete",
+  "bio": "Franciscan scholar whose Postillae on the whole Bible were the standard literal commentary of the late Middle Ages."
+ },
+ "jansenius": {
+  "name": "Cornelius Jansenius of Ghent",
+  "life": "1510-1576",
+  "year": 1549,
+  "era": "Early modern",
+  "role": "Bishop of Ghent",
+  "bio": "Louvain exegete and first bishop of Ghent, author of a Concordia evangelica (not to be confused with his nephew-namesake of Ypres)."
+ },
+ "worthington": {
+  "name": "Thomas Worthington",
+  "life": "1549-1627",
+  "year": 1610,
+  "era": "Early modern",
+  "role": "Priest, President of the English College at Douai",
+  "bio": "Wrote the annotations of the original Douay Old Testament (1609-1610), which Haydock cites as 'Worthington'."
+ },
+ "bellarmine": {
+  "name": "St. Robert Bellarmine",
+  "life": "1542-1621",
+  "year": 1611,
+  "era": "Early modern",
+  "role": "Jesuit cardinal, Doctor of the Church",
+  "bio": "Jesuit theologian of the Catholic Reformation. His Explanation of the Psalms (1611) was written for clergy praying the Divine Office."
+ },
+ "lapide": {
+  "name": "Cornelius a Lapide",
+  "life": "1567-1637",
+  "year": 1630,
+  "era": "Early modern",
+  "role": "Jesuit exegete",
+  "bio": "Flemish Jesuit whose commentaries on nearly the whole Bible gather the Fathers and the medieval tradition; his Gospels were translated into English in the 1870s-1880s."
+ },
+ "tirinus": {
+  "name": "Jacobus Tirinus",
+  "life": "1580-1636",
+  "year": 1632,
+  "era": "Early modern",
+  "role": "Jesuit exegete",
+  "bio": "Flemish Jesuit whose one-volume commentary on the whole Bible (1632) was widely used by preachers; Haydock often quotes him on the Gospels."
+ },
+ "calmet": {
+  "name": "Augustin Calmet",
+  "life": "1672-1757",
+  "year": 1720,
+  "era": "Early modern",
+  "role": "Benedictine abbot and biblical scholar",
+  "bio": "Lorraine Benedictine whose literal commentary on the whole Bible (1707-1716) is the most frequently cited authority in Haydock."
+ },
+ "witham": {
+  "name": "Robert Witham",
+  "life": "c. 1667-1738",
+  "year": 1730,
+  "era": "Early modern",
+  "role": "Priest, President of the English College at Douai",
+  "bio": "His Annotations on the New Testament (1730) supply most of the notes on the epistles in Haydock's commentary."
+ },
+ "haydock": {
+  "name": "George Leo Haydock (compiler)",
+  "life": "1774-1849",
+  "year": 1811,
+  "era": "Modern",
+  "role": "English Catholic priest",
+  "bio": "Compiled the notes of the Douay Bible (1811-1814) from Challoner, Calmet, Witham, Worthington and many others; the 1859 edition is the one quoted here."
+ },
+ "newman": {
+  "name": "St. John Henry Newman",
+  "life": "1801-1890",
+  "year": 1837,
+  "era": "Modern",
+  "role": "Cardinal, Doctor of the Church (2025)",
+  "bio": "Preached the Parochial and Plain Sermons as an Anglican at Oxford (1830s); became a Catholic in 1845, a cardinal in 1879, was canonized in 2019 and declared a Doctor of the Church in 2025. The sermons were re-issued with his consent in 1868."
+ },
+ "benedict16": {
+  "name": "Pope Benedict XVI",
+  "life": "1927-2022",
+  "year": 2008,
+  "era": "Modern",
+  "role": "Pope (2005-2013)",
+  "bio": "Theologian pope; his Angelus addresses of 2008 and 2011 comment directly on this Sunday's readings."
+ },
+ "francis": {
+  "name": "Pope Francis",
+  "life": "1936-2025",
+  "year": 2017,
+  "era": "Modern",
+  "role": "Pope (2013-2025)",
+  "bio": "Commented on the Second Sunday of Advent, Year B, in 2014, 2017, 2020 and 2023."
+ }
+}

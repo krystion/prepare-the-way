@@ -1,0 +1,610 @@
+{
+ "generated": "2026-11-29T13:29:54Z",
+ "counts": {
+  "exact": 90,
+  "summary": 7,
+  "ocr": 1
+ },
+ "sources": {
+  "na-aug-ps85": {
+   "ok": true,
+   "bytes": 41941
+  },
+  "na-aug-tr4": {
+   "ok": true,
+   "bytes": 47124
+  },
+  "na-aug-cog20": {
+   "ok": true,
+   "bytes": 215334
+  },
+  "na-iren-3-10": {
+   "ok": true,
+   "bytes": 28105
+  },
+  "na-iren-5-23": {
+   "ok": true,
+   "bytes": 13775
+  },
+  "na-clem-paed1": {
+   "ok": true,
+   "bytes": 206925
+  },
+  "na-origen-john6": {
+   "ok": true,
+   "bytes": 220417
+  },
+  "na-cyprian-pat": {
+   "ok": true,
+   "bytes": 57534
+  },
+  "na-methodius": {
+   "ok": true,
+   "bytes": 104239
+  },
+  "na-cyril-3": {
+   "ok": true,
+   "bytes": 38936
+  },
+  "na-cyril-12": {
+   "ok": true,
+   "bytes": 66730
+  },
+  "na-greg-or39": {
+   "ok": true,
+   "bytes": 54813
+  },
+  "na-chrys-mt10": {
+   "ok": true,
+   "bytes": 43198
+  },
+  "na-st-3-38": {
+   "ok": true,
+   "bytes": 53970
+  },
+  "na-st-supp-91": {
+   "ok": true,
+   "bytes": 69637
+  },
+  "ccel-catena-mark": {
+   "ok": true,
+   "bytes": 852666
+  },
+  "isidore-catena-luke": {
+   "ok": true,
+   "bytes": 3719544
+  },
+  "hay-isa40": {
+   "ok": true,
+   "bytes": 28780
+  },
+  "hay-ps84": {
+   "ok": true,
+   "bytes": 22039
+  },
+  "hay-2pet3": {
+   "ok": true,
+   "bytes": 24593
+  },
+  "hay-mark1": {
+   "ok": true,
+   "bytes": 38622
+  },
+  "nm-pps4-22": {
+   "ok": true,
+   "bytes": 29538
+  },
+  "nm-pps6-17": {
+   "ok": true,
+   "bytes": 39857
+  },
+  "ia-bellarmine": {
+   "ok": true,
+   "bytes": 2731137
+  },
+  "ia-lapide-3": {
+   "ok": true,
+   "bytes": 954742
+  },
+  "ia-bernard-1909": {
+   "ok": true,
+   "bytes": 288038
+  }
+ },
+ "readings": {
+  "isa": {
+   "verses": 8,
+   "matched": 8
+  },
+  "ps": {
+   "verses": 6,
+   "matched": 6
+  },
+  "pet": {
+   "verses": 7,
+   "matched": 7
+  },
+  "mark": {
+   "verses": 8,
+   "matched": 8
+  }
+ },
+ "entries": {
+  "isa1-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa1-francis2014": {
+   "status": "summary"
+  },
+  "isa1-benedict2008": {
+   "status": "summary"
+  },
+  "isa3-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa3-cyril3": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa3-aug-tr4": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa3-origen-john": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa3-ambrose": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa3-origen-luke": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "isa3-gregory": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa4-origen": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa4-chrys": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa4-gregnyssa": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa4-gregory": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa4-francis2017": {
+   "status": "summary"
+  },
+  "isa5-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa5-chrys": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa5-cyril-alex": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa5-gregory": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa9-cyril12": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa9-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa10-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa11-clement": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "isa11-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps9-aug": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps9-bellarmine": {
+   "status": "ocr",
+   "segments": 1,
+   "min_score": 0.996
+  },
+  "ps9-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps10-aug": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps10-bellarmine": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps10-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps11-aug": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps11-bellarmine": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps11-bernard": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps11-haydock": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps12-aug": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps12-aug-confess": {
+   "status": "exact",
+   "segments": 3,
+   "min_score": 1.0
+  },
+  "ps12-bellarmine": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps13-aug": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps13-bellarmine": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps13-jerome": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps14-aug": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "ps14-bellarmine": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "ps14-lyra": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet8-witham": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet8-irenaeus": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet8-newman": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet9-cyprian": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet9-witham": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet9-newman": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet10-witham": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet10-aug": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "pet10-methodius": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet11-witham": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet12-newman-watch": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet12-newman-watch2": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet13-aug": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet13-aquinas": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet13-aquinas2": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "pet14-witham": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk1-bede": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk1-hilary": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk1-psjerome": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk1-witham": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk1-lapide": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk1-irenaeus": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk1-cyril3": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk2-bede": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk2-lapide": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk2-bede-angel": {
+   "status": "exact",
+   "segments": 3,
+   "min_score": 1.0
+  },
+  "mk2-theophylact": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk3-bede-voice": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk3-bede-prepare": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk3-psjerome": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk3-victor": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk3-francis2023": {
+   "status": "summary"
+  },
+  "mk3-benedict2011": {
+   "status": "summary"
+  },
+  "mk4-bede": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk4-theophylact": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk4-aquinas": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk4-chrys": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk4-lapide": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk4-jansenius": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk4-gregnaz": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk4-francis2020": {
+   "status": "summary"
+  },
+  "mk5-cyril3": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk5-bede": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk6-cyril3": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk6-chrys": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk6-bede": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk6-gregory": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk6-tirinus": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk6-benedict2011": {
+   "status": "summary"
+  },
+  "mk7-victor": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk7-gregory": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk7-theophylact": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk7-bede": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  },
+  "mk8-bede": {
+   "status": "exact",
+   "segments": 2,
+   "min_score": 1.0
+  },
+  "mk8-jerome": {
+   "status": "exact",
+   "segments": 1,
+   "min_score": 1.0
+  }
+ }
+}
